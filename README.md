@@ -209,6 +209,7 @@
 
 ## Python 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - NVR with realtime local object detection for IP cameras
 - [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. 🧡
