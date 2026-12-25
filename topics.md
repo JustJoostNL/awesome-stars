@@ -497,6 +497,7 @@
 
 ## docker 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [calagopus/panel](https://github.com/calagopus/panel) - A modern game server management panel built in Rust. Deploy, monitor, and manage Minecraft, Rust, and other game servers with industry-leading performance.
 - [seerr-team/seerr](https://github.com/seerr-team/seerr) - Open-source media request and discovery manager for Jellyfin, Plex, and Emby.
 - [traefik/traefik](https://github.com/traefik/traefik) - The Cloud Native Application Proxy
@@ -562,6 +563,7 @@
 
 ## fastapi 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [polarsource/polar](https://github.com/polarsource/polar) - Polar — A billing platform for the intelligence era
 
 ## finance 
@@ -1275,6 +1277,7 @@
 
 ## python 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 - [blacklanternsecurity/bbot](https://github.com/blacklanternsecurity/bbot) - The recursive internet scanner for hackers. 🧡
@@ -1306,6 +1309,7 @@
 
 ## react 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [jpudysz/react-native-unistyles](https://github.com/jpudysz/react-native-unistyles) - Level up your React Native StyleSheet
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [calagopus/panel](https://github.com/calagopus/panel) - A modern game server management panel built in Rust. Deploy, monitor, and manage Minecraft, Rust, and other game servers with industry-leading performance.
@@ -1435,6 +1439,7 @@
 
 ## rest-api 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [br-g/openf1](https://github.com/br-g/openf1) - OpenF1 API - Real-time and historical Formula 1 data
 - [getshlink/shlink](https://github.com/getshlink/shlink) - The definitive self-hosted URL shortener
 
@@ -1502,6 +1507,7 @@
 
 ## self-hosted 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [databasus/databasus](https://github.com/databasus/databasus) - PostgreSQL backup tool with Point-In-Time-Recovery and restore verification
 - [significa/app-distribution-server](https://github.com/significa/app-distribution-server) - Simple, self-hosted Android and iOS mobile app distribution server (for IPA and APK files).
 - [docusealco/docuseal](https://github.com/docusealco/docuseal) - Open source DocuSign alternative. Create, fill, and sign digital documents ✍️
@@ -1544,6 +1550,7 @@
 
 ## sqlite 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [TableProApp/TablePro](https://github.com/TableProApp/TablePro) - Free, open-source native database client for macOS, Windows, Linux, iPhone and iPad.
 - [WGDashboard/WGDashboard](https://github.com/WGDashboard/WGDashboard) - Simple dashboard for WireGuard VPN written in Python & Vue.js
 - [prisma/orm](https://github.com/prisma/orm) - The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.
@@ -1630,6 +1637,7 @@
 
 ## typescript 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [jpudysz/react-native-unistyles](https://github.com/jpudysz/react-native-unistyles) - Level up your React Native StyleSheet
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [oxc-project/oxc](https://github.com/oxc-project/oxc) - ⚓ A collection of high-performance JavaScript tools.
@@ -1685,6 +1693,7 @@
 
 ## vpn 
 
+- [amaze-labs/IPMaze](https://github.com/amaze-labs/IPMaze) - Self-hosted IP address management for homelabs and small networks: sites, networks, hosts and VMs, switches and their ports, Wi-Fi, VIPs, clusters and VPNs, with drawings of the network, a web UI and 
 - [TrustTunnel/TrustTunnel](https://github.com/TrustTunnel/TrustTunnel) - Modern, fast and obfuscated VPN protocol
 - [fosrl/pangolin](https://github.com/fosrl/pangolin) - Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 - [DefGuard/defguard](https://github.com/DefGuard/defguard) - Zero-Trust access management with true WireGuard® 2FA/MFA
